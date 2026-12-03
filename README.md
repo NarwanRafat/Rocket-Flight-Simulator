@@ -2,13 +2,12 @@
 
 ## Overview
 
-This independent research project explores rocket flight dynamics, 
-propulsion, and trajectory prediction using mathematical modeling, 
+This independent research project explores rocket flight dynamics,
+propulsion, and trajectory prediction using mathematical modeling,
 Python, and OpenRocket.
 
-The repository contains Python implementations supporting the research 
-paper **"Rocket Flight Simulator,"** connecting theoretical physics 
-with computational modeling.
+The project connects theoretical physics with computational modeling
+to investigate the principles governing rocket flight and performance.
 
 ## Repository Structure
 
@@ -16,7 +15,26 @@ with computational modeling.
 |------|-------------|
 | `research.py` | Calculates theoretical delta-v, exhaust velocity, and mass ratio using the Tsiolkovsky rocket equation. |
 | `momentum.py` | Calculates average mass and a simplified momentum estimate. |
-| `Rocket Flight Simulator.docx` | Research paper covering theoretical principles and the simulation framework. |
+| `Rocket Flight Simulator.docx` | Research paper presenting the theoretical foundations and mathematical framework. |
+
+## Research Paper
+
+The research paper **"Rocket Flight Simulator"** investigates the
+physical and mathematical principles governing rocket motion,
+aerodynamic stability, and flight efficiency.
+
+The study covers:
+
+- Rocket propulsion and motor forces
+- Tsiolkovsky rocket equation
+- Momentum and impulse
+- Atmospheric density and aerodynamic drag
+- Gravitational forces
+- Variable-mass dynamics and degrees of freedom
+
+The research explores how mathematical models and digital
+simulation can support rocket performance analysis without
+physical experimentation.
 
 ## Technologies Used
 
@@ -43,18 +61,10 @@ python momentum.py
 
 Both programs accept user-defined inputs and display calculated results.
 
-## Future Development
-
-- Impulse and gravitational force modeling
-- Atmospheric density and aerodynamic drag
-- Variable-mass dynamics
-- 3-DOF and 6-DOF flight simulations
-- Rocket trajectory visualization
-
 ## Project Status
 
-🚧 Ongoing independent research and development in aerospace 
-engineering and computational physics.
+Ongoing independent research in aerospace engineering
+and computational physics.
 
 ## Author
 
